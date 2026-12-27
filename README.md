@@ -69,7 +69,7 @@ The reminders end up in the list you choose (default `Tasks`), each with the tit
 ## Install
 
 ```bash
-git clone https://github.com/favidei/books-to-shortcuts.git
+git clone https://github.com/favigate/books-to-shortcuts.git
 cd books-to-shortcuts
 python3 addbooks.py --help
 ```
